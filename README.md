@@ -100,15 +100,8 @@ streamlit run app.py
 
 ##  Screenshots
 
-> Add screenshots of your application here.
-
-Example:
-
-* Home Page
-* Movie Selection
-* Recommendation Results
-
----
+![App Screenshot](./assets/screenshot.png)
+![movie recommender](./assets/screenshot.png)
 
 ##  Future Improvements
 
