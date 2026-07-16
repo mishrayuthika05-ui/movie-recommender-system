@@ -100,7 +100,7 @@ streamlit run app.py
 
 ##  Screenshots
 
-![App Screenshot](./assets/screenshot.png)
+![App Screenshot](https://github.com/mishrayuthika05-ui/movie-recommender-system/blob/main/Screenshot%202026-07-16%20125415.png?raw=true)
 ![movie recommender](./assets/screenshot.png)
 
 ##  Future Improvements
