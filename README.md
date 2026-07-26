@@ -126,4 +126,4 @@ streamlit run app.py
 
 ## ⭐ Support
 
-If you found this project helpful, consider giving it a **⭐ Star** on GitHub. 
+If you found this project helpful, consider giving it a **⭐ Star** on Github. 
